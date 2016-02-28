@@ -11,3 +11,7 @@ Selecionando a opção True (verdadeiro), esse post será aberto num modal toda 
 No painel do WordPress, indo em Configurações -> Reveal Modal temos uma página com algumas opções do plugin.
 
 ![](http://i.imgur.com/Be2hkOY.png)
+
+* **MODAL COLOR:** Escolha a cor do plano de fundo do seu post.
+* **BACKGROUND OPACITY:** Aqui você poderá definir a opacidade do plano de fundo do seu post.
+* **CLOSE ICON COLOR:** Escolha a cor do ícone de "Fechar" da janela de reveal modal.
