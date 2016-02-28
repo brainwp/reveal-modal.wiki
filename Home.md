@@ -1,3 +1,3 @@
 ![](http://i.imgur.com/XkOczOY.png)
-
-Welcome to the reveal-modal wiki!
+PT_BR: Seja bem vindo ao wiki do Reveal Modal WP!
+EN: Welcome to the Reveal Modal WP wiki!
